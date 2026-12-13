@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASHBOUND — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+    <!-- painted backdrop: sky, moon, ruins, mist, drifting embers -->
+    <div id="backdrop"></div>
+    <canvas id="embers" width="1280" height="800"></canvas>
+    <div id="vignette"></div>
+
+    <!-- run status bar: health, gold, floor, relics, potions, deck -->
+    <header id="topbar"></header>
+
+    <!-- one screen at a time lives here: title, map, battle, reward, shop, rest, event, end -->
+    <main id="screen"></main>
+
+    <!-- battle hand + energy + piles + end turn -->
+    <section id="handzone"></section>
+
+    <!-- overlays: deck viewer, card picker, help, toasts, floating combat text -->
+    <div id="overlay"></div>
+    <div id="fx"></div>
+    <div id="toast"></div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
