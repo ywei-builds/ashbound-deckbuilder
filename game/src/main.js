@@ -22,7 +22,7 @@ let screenName = 'title';
 // ---------- stage fitting & ember particles ----------
 function fitStage() {
   const scale = Math.min(innerWidth / 1280, innerHeight / 800);
-  $('#stage').style.transform = `scale(${scale})`;
+  $('#stage').style.transform = `translate(-50%, -50%) scale(${scale})`;
 }
 addEventListener('resize', fitStage);
 
